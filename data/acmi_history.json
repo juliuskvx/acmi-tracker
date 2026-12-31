@@ -1,6 +1,4599 @@
 {
   "days": [
     {
+      "last_updated": "2026-12-31 11:48 LT",
+      "report_date": "2026-12-30",
+      "interval_from": "2026-12-30 00:01",
+      "interval_to": "2026-12-30 23:59",
+      "operator_summaries": {
+        "Avion Express": {
+          "total_flights": 31,
+          "total_bh": 41.4,
+          "acmi_flights": 31,
+          "acmi_bh": 41.4,
+          "active_aircraft": 7
+        },
+        "Heston": {
+          "total_flights": 10,
+          "total_bh": 34.3,
+          "acmi_flights": 6,
+          "acmi_bh": 18.4,
+          "active_aircraft": 6
+        },
+        "GetJet": {
+          "total_flights": 33,
+          "total_bh": 67.6,
+          "acmi_flights": 33,
+          "acmi_bh": 67.6,
+          "active_aircraft": 7
+        },
+        "Enter Air": {
+          "total_flights": 54,
+          "total_bh": 195.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "active_aircraft": 19
+        },
+        "Smartwings": {
+          "total_flights": 31,
+          "total_bh": 73.4,
+          "acmi_flights": 17,
+          "acmi_bh": 27.8,
+          "active_aircraft": 12
+        },
+        "Titan Airways": {
+          "total_flights": 7,
+          "total_bh": 17.5,
+          "acmi_flights": 5,
+          "acmi_bh": 8.0,
+          "active_aircraft": 4
+        },
+        "AirExplore": {
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "active_aircraft": 0
+        }
+      },
+      "client_map": {
+        "APO": {
+          "name": "Azores Airlines",
+          "providers": {
+            "Avion Express": {
+              "flights": 17,
+              "bh": 14.3,
+              "aircraft_count": 3,
+              "aircraft": [
+                "LY-MLF",
+                "LY-MLI",
+                "LY-NVJ"
+              ]
+            }
+          }
+        },
+        "AOP": {
+          "name": "AOP",
+          "providers": {
+            "Avion Express": {
+              "flights": 2,
+              "bh": 1.5,
+              "aircraft_count": 1,
+              "aircraft": [
+                "LY-NVJ"
+              ]
+            }
+          }
+        },
+        "P47": {
+          "name": "P47",
+          "providers": {
+            "Avion Express": {
+              "flights": 2,
+              "bh": 1.5,
+              "aircraft_count": 1,
+              "aircraft": [
+                "LY-NVJ"
+              ]
+            }
+          }
+        },
+        "DWI": {
+          "name": "DWI",
+          "providers": {
+            "Avion Express": {
+              "flights": 2,
+              "bh": 7.7,
+              "aircraft_count": 1,
+              "aircraft": [
+                "9H-AMJ"
+              ]
+            }
+          }
+        },
+        "ROT": {
+          "name": "ROT",
+          "providers": {
+            "Avion Express": {
+              "flights": 4,
+              "bh": 7.8,
+              "aircraft_count": 1,
+              "aircraft": [
+                "9H-MLB"
+              ]
+            }
+          }
+        },
+        "TUX": {
+          "name": "TUX",
+          "providers": {
+            "Avion Express": {
+              "flights": 2,
+              "bh": 1.4,
+              "aircraft_count": 1,
+              "aircraft": [
+                "9H-SWC"
+              ]
+            }
+          }
+        },
+        "UBG": {
+          "name": "UBG",
+          "providers": {
+            "Avion Express": {
+              "flights": 2,
+              "bh": 7.2,
+              "aircraft_count": 1,
+              "aircraft": [
+                "9H-SWD"
+              ]
+            }
+          }
+        },
+        "SYR": {
+          "name": "Syrian Arab Airlines",
+          "providers": {
+            "Heston": {
+              "flights": 2,
+              "bh": 8.2,
+              "aircraft_count": 1,
+              "aircraft": [
+                "LY-MHL"
+              ]
+            }
+          }
+        },
+        "GXA": {
+          "name": "GXA",
+          "providers": {
+            "Heston": {
+              "flights": 4,
+              "bh": 10.2,
+              "aircraft_count": 2,
+              "aircraft": [
+                "9H-BRB",
+                "9H-REU"
+              ]
+            }
+          }
+        },
+        "RWD": {
+          "name": "RWD",
+          "providers": {
+            "GetJet": {
+              "flights": 3,
+              "bh": 7.6,
+              "aircraft_count": 1,
+              "aircraft": [
+                "LY-FAS"
+              ]
+            }
+          }
+        },
+        "ETD": {
+          "name": "Etihad Airways",
+          "providers": {
+            "GetJet": {
+              "flights": 15,
+              "bh": 30.8,
+              "aircraft_count": 3,
+              "aircraft": [
+                "LY-MAL",
+                "LY-NOW",
+                "LY-TEN"
+              ]
+            }
+          }
+        },
+        "FKH": {
+          "name": "FKH",
+          "providers": {
+            "GetJet": {
+              "flights": 4,
+              "bh": 11.6,
+              "aircraft_count": 1,
+              "aircraft": [
+                "LY-DUE"
+              ]
+            }
+          }
+        },
+        "SZN": {
+          "name": "Air Senegal",
+          "providers": {
+            "GetJet": {
+              "flights": 11,
+              "bh": 17.6,
+              "aircraft_count": 2,
+              "aircraft": [
+                "LY-SEI",
+                "LY-UNO"
+              ]
+            }
+          }
+        },
+        "TVP": {
+          "name": "Smartwings Poland",
+          "providers": {
+            "Smartwings": {
+              "flights": 2,
+              "bh": 9.1,
+              "aircraft_count": 2,
+              "aircraft": [
+                "OK-SWH",
+                "OK-SWI"
+              ]
+            }
+          }
+        },
+        "RA": {
+          "name": "RA",
+          "providers": {
+            "Smartwings": {
+              "flights": 2,
+              "bh": 0.0,
+              "aircraft_count": 1,
+              "aircraft": [
+                "OK-SWH"
+              ]
+            }
+          }
+        },
+        "TVL": {
+          "name": "Travel Service",
+          "providers": {
+            "Smartwings": {
+              "flights": 1,
+              "bh": 4.0,
+              "aircraft_count": 1,
+              "aircraft": [
+                "OK-SWJ"
+              ]
+            }
+          }
+        },
+        "TVF": {
+          "name": "TVF",
+          "providers": {
+            "Smartwings": {
+              "flights": 6,
+              "bh": 11.9,
+              "aircraft_count": 2,
+              "aircraft": [
+                "OK-TSF",
+                "OK-TVU"
+              ]
+            }
+          }
+        },
+        "CRC": {
+          "name": "Camair-Co",
+          "providers": {
+            "Smartwings": {
+              "flights": 6,
+              "bh": 2.8,
+              "aircraft_count": 1,
+              "aircraft": [
+                "OK-TVJ"
+              ]
+            }
+          }
+        },
+        "BCS": {
+          "name": "EAT Leipzig",
+          "providers": {
+            "Titan Airways": {
+              "flights": 5,
+              "bh": 8.0,
+              "aircraft_count": 3,
+              "aircraft": [
+                "9H-ZTB",
+                "9H-ZTC",
+                "9H-ZTD"
+              ]
+            }
+          }
+        }
+      },
+      "fleet": [
+        {
+          "registration": "LY-MLF",
+          "type": "A320",
+          "owner_icao": "AVE",
+          "owner_name": "Avion Express",
+          "group": "Avion Express",
+          "total_flights": 7,
+          "total_bh": 4.9,
+          "acmi_flights": 7,
+          "acmi_bh": 4.9,
+          "clients": [
+            {
+              "icao": "APO",
+              "name": "Azores Airlines",
+              "flights": 7,
+              "bh": 4.9
+            }
+          ],
+          "routes": [
+            "DNMM-DNBE",
+            "DNBE-DNAA",
+            "DNAA-DNBE",
+            "DNBE-DNMM",
+            "DNMM-DNPO",
+            "DNPO-DNMM",
+            "DNMM-DNKN"
+          ],
+          "flight_log": [
+            {
+              "callsign": "APO7170",
+              "operator_icao": "APO",
+              "operator_name": "Azores Airlines",
+              "is_acmi": true,
+              "route": "DNMM-DNBE",
+              "dep_time": "2026-12-30T07:34:30Z",
+              "arr_time": "2026-12-30T08:10:30Z",
+              "bh": 0.6
+            },
+            {
+              "callsign": "APO7171",
+              "operator_icao": "APO",
+              "operator_name": "Azores Airlines",
+              "is_acmi": true,
+              "route": "DNBE-DNAA",
+              "dep_time": "2026-12-30T08:58:31Z",
+              "arr_time": "2026-12-30T09:44:06Z",
+              "bh": 0.8
+            },
+            {
+              "callsign": "APO7172",
+              "operator_icao": "APO",
+              "operator_name": "Azores Airlines",
+              "is_acmi": true,
+              "route": "DNAA-DNBE",
+              "dep_time": "2026-12-30T11:19:52Z",
+              "arr_time": null,
+              "bh": 0.0
+            },
+            {
+              "callsign": "APO7173",
+              "operator_icao": "APO",
+              "operator_name": "Azores Airlines",
+              "is_acmi": true,
+              "route": "DNBE-DNMM",
+              "dep_time": "2026-12-30T12:53:04Z",
+              "arr_time": "2026-12-30T13:26:56Z",
+              "bh": 0.6
+            },
+            {
+              "callsign": "APO7194",
+              "operator_icao": "APO",
+              "operator_name": "Azores Airlines",
+              "is_acmi": true,
+              "route": "DNMM-DNPO",
+              "dep_time": "2026-12-30T15:10:47Z",
+              "arr_time": "2026-12-30T15:55:24Z",
+              "bh": 0.7
+            },
+            {
+              "callsign": "APO7197",
+              "operator_icao": "APO",
+              "operator_name": "Azores Airlines",
+              "is_acmi": true,
+              "route": "DNPO-DNMM",
+              "dep_time": "2026-12-30T16:45:14Z",
+              "arr_time": "2026-12-30T17:44:13Z",
+              "bh": 1.0
+            },
+            {
+              "callsign": "APO7424",
+              "operator_icao": "APO",
+              "operator_name": "Azores Airlines",
+              "is_acmi": true,
+              "route": "DNMM-DNKN",
+              "dep_time": "2026-12-30T19:19:03Z",
+              "arr_time": "2026-12-30T20:31:22Z",
+              "bh": 1.2
+            }
+          ]
+        },
+        {
+          "registration": "LY-MLG",
+          "type": "A320",
+          "owner_icao": "AVE",
+          "owner_name": "Avion Express",
+          "group": "Avion Express",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "LY-MLI",
+          "type": "A320",
+          "owner_icao": "AVE",
+          "owner_name": "Avion Express",
+          "group": "Avion Express",
+          "total_flights": 8,
+          "total_bh": 7.7,
+          "acmi_flights": 8,
+          "acmi_bh": 7.7,
+          "clients": [
+            {
+              "icao": "APO",
+              "name": "Azores Airlines",
+              "flights": 8,
+              "bh": 7.7
+            }
+          ],
+          "routes": [
+            "DNAA-DNMM",
+            "DNMM-DNAA"
+          ],
+          "flight_log": [
+            {
+              "callsign": "APO7129",
+              "operator_icao": "APO",
+              "operator_name": "Azores Airlines",
+              "is_acmi": true,
+              "route": "DNAA-DNMM",
+              "dep_time": "2026-12-29T21:22:24Z",
+              "arr_time": "2026-12-29T22:14:36Z",
+              "bh": 0.9
+            },
+            {
+              "callsign": "APO7120",
+              "operator_icao": "APO",
+              "operator_name": "Azores Airlines",
+              "is_acmi": true,
+              "route": "DNMM-DNAA",
+              "dep_time": "2026-12-30T05:43:20Z",
+              "arr_time": "2026-12-30T06:37:17Z",
+              "bh": 0.9
+            },
+            {
+              "callsign": "APO7121",
+              "operator_icao": "APO",
+              "operator_name": "Azores Airlines",
+              "is_acmi": true,
+              "route": "DNAA-DNMM",
+              "dep_time": "2026-12-30T07:49:27Z",
+              "arr_time": "2026-12-30T08:39:19Z",
+              "bh": 0.8
+            },
+            {
+              "callsign": "APO7122",
+              "operator_icao": "APO",
+              "operator_name": "Azores Airlines",
+              "is_acmi": true,
+              "route": "DNMM-DNAA",
+              "dep_time": "2026-12-30T09:48:44Z",
+              "arr_time": "2026-12-30T10:46:35Z",
+              "bh": 1.0
+            },
+            {
+              "callsign": "APO7123",
+              "operator_icao": "APO",
+              "operator_name": "Azores Airlines",
+              "is_acmi": true,
+              "route": "DNAA-DNMM",
+              "dep_time": "2026-12-30T12:38:16Z",
+              "arr_time": "2026-12-30T13:35:04Z",
+              "bh": 0.9
+            },
+            {
+              "callsign": "APO7126",
+              "operator_icao": "APO",
+              "operator_name": "Azores Airlines",
+              "is_acmi": true,
+              "route": "DNMM-DNAA",
+              "dep_time": "2026-12-30T15:17:13Z",
+              "arr_time": "2026-12-30T16:18:02Z",
+              "bh": 1.0
+            },
+            {
+              "callsign": "APO7127",
+              "operator_icao": "APO",
+              "operator_name": "Azores Airlines",
+              "is_acmi": true,
+              "route": "DNAA-DNMM",
+              "dep_time": "2026-12-30T17:48:00Z",
+              "arr_time": "2026-12-30T19:07:57Z",
+              "bh": 1.3
+            },
+            {
+              "callsign": "APO7128",
+              "operator_icao": "APO",
+              "operator_name": "Azores Airlines",
+              "is_acmi": true,
+              "route": "DNMM-DNAA",
+              "dep_time": "2026-12-30T21:04:22Z",
+              "arr_time": "2026-12-30T21:59:44Z",
+              "bh": 0.9
+            }
+          ]
+        },
+        {
+          "registration": "LY-NVE",
+          "type": "A320",
+          "owner_icao": "AVE",
+          "owner_name": "Avion Express",
+          "group": "Avion Express",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "LY-NVG",
+          "type": "A320",
+          "owner_icao": "AVE",
+          "owner_name": "Avion Express",
+          "group": "Avion Express",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "LY-NVI",
+          "type": "A320",
+          "owner_icao": "AVE",
+          "owner_name": "Avion Express",
+          "group": "Avion Express",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "LY-NVJ",
+          "type": "A320",
+          "owner_icao": "AVE",
+          "owner_name": "Avion Express",
+          "group": "Avion Express",
+          "total_flights": 6,
+          "total_bh": 4.7,
+          "acmi_flights": 6,
+          "acmi_bh": 4.7,
+          "clients": [
+            {
+              "icao": "APO",
+              "name": "Azores Airlines",
+              "flights": 2,
+              "bh": 1.7
+            },
+            {
+              "icao": "AOP",
+              "name": "AOP",
+              "flights": 2,
+              "bh": 1.5
+            },
+            {
+              "icao": "P47",
+              "name": "P47",
+              "flights": 2,
+              "bh": 1.5
+            }
+          ],
+          "routes": [
+            "DNMM-DNAS",
+            "DNAS-DNAA",
+            "DNAA-DNAS",
+            "DNAS-DNMM"
+          ],
+          "flight_log": [
+            {
+              "callsign": "AOP7860",
+              "operator_icao": "AOP",
+              "operator_name": "AOP",
+              "is_acmi": true,
+              "route": "DNMM-DNAS",
+              "dep_time": "2026-12-30T07:10:19Z",
+              "arr_time": "2026-12-30T07:50:58Z",
+              "bh": 0.7
+            },
+            {
+              "callsign": "AOP7861",
+              "operator_icao": "AOP",
+              "operator_name": "AOP",
+              "is_acmi": true,
+              "route": "DNAS-DNAA",
+              "dep_time": "2026-12-30T09:56:58Z",
+              "arr_time": "2026-12-30T10:43:52Z",
+              "bh": 0.8
+            },
+            {
+              "callsign": "P47862",
+              "operator_icao": "P47",
+              "operator_name": "P47",
+              "is_acmi": true,
+              "route": "DNAA-DNAS",
+              "dep_time": "2026-12-30T12:22:00Z",
+              "arr_time": "2026-12-30T13:06:13Z",
+              "bh": 0.7
+            },
+            {
+              "callsign": "P47863",
+              "operator_icao": "P47",
+              "operator_name": "P47",
+              "is_acmi": true,
+              "route": "DNAS-DNMM",
+              "dep_time": "2026-12-30T14:18:31Z",
+              "arr_time": "2026-12-30T15:04:48Z",
+              "bh": 0.8
+            },
+            {
+              "callsign": "APO7864",
+              "operator_icao": "APO",
+              "operator_name": "Azores Airlines",
+              "is_acmi": true,
+              "route": "DNMM-DNAS",
+              "dep_time": "2026-12-30T16:40:36Z",
+              "arr_time": "2026-12-30T17:19:49Z",
+              "bh": 0.7
+            },
+            {
+              "callsign": "APO7867",
+              "operator_icao": "APO",
+              "operator_name": "Azores Airlines",
+              "is_acmi": true,
+              "route": "DNAS-DNMM",
+              "dep_time": "2026-12-30T18:15:12Z",
+              "arr_time": "2026-12-30T19:17:50Z",
+              "bh": 1.0
+            }
+          ]
+        },
+        {
+          "registration": "LY-NVL",
+          "type": "A320",
+          "owner_icao": "AVE",
+          "owner_name": "Avion Express",
+          "group": "Avion Express",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "LY-NVM",
+          "type": "A320",
+          "owner_icao": "AVE",
+          "owner_name": "Avion Express",
+          "group": "Avion Express",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "LY-NVN",
+          "type": "A320",
+          "owner_icao": "AVE",
+          "owner_name": "Avion Express",
+          "group": "Avion Express",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "9H-AMH",
+          "type": "A320",
+          "owner_icao": "MLT",
+          "owner_name": "Avion Express Malta",
+          "group": "Avion Express",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "9H-AMI",
+          "type": "A320",
+          "owner_icao": "MLT",
+          "owner_name": "Avion Express Malta",
+          "group": "Avion Express",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "9H-AMJ",
+          "type": "A320",
+          "owner_icao": "MLT",
+          "owner_name": "Avion Express Malta",
+          "group": "Avion Express",
+          "total_flights": 2,
+          "total_bh": 7.7,
+          "acmi_flights": 2,
+          "acmi_bh": 7.7,
+          "clients": [
+            {
+              "icao": "DWI",
+              "name": "DWI",
+              "flights": 2,
+              "bh": 7.7
+            }
+          ],
+          "routes": [
+            "MDPC-KEWR",
+            "KEWR-MDPC"
+          ],
+          "flight_log": [
+            {
+              "callsign": "DWI5370",
+              "operator_icao": "DWI",
+              "operator_name": "DWI",
+              "is_acmi": true,
+              "route": "MDPC-KEWR",
+              "dep_time": "2026-12-30T00:49:32Z",
+              "arr_time": "2026-12-30T04:44:05Z",
+              "bh": 3.9
+            },
+            {
+              "callsign": "DWI5371",
+              "operator_icao": "DWI",
+              "operator_name": "DWI",
+              "is_acmi": true,
+              "route": "KEWR-MDPC",
+              "dep_time": "2026-12-30T11:57:40Z",
+              "arr_time": "2026-12-30T15:47:12Z",
+              "bh": 3.8
+            }
+          ]
+        },
+        {
+          "registration": "9H-AMK",
+          "type": "A320",
+          "owner_icao": "MLT",
+          "owner_name": "Avion Express Malta",
+          "group": "Avion Express",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "9H-AML",
+          "type": "A320",
+          "owner_icao": "MLT",
+          "owner_name": "Avion Express Malta",
+          "group": "Avion Express",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "9H-AMM",
+          "type": "A320",
+          "owner_icao": "MLT",
+          "owner_name": "Avion Express Malta",
+          "group": "Avion Express",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "9H-AMP",
+          "type": "A320",
+          "owner_icao": "MLT",
+          "owner_name": "Avion Express Malta",
+          "group": "Avion Express",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "9H-AMV",
+          "type": "A320",
+          "owner_icao": "MLT",
+          "owner_name": "Avion Express Malta",
+          "group": "Avion Express",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "9H-GKJ",
+          "type": "A320",
+          "owner_icao": "MLT",
+          "owner_name": "Avion Express Malta",
+          "group": "Avion Express",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "9H-GKK",
+          "type": "A320",
+          "owner_icao": "MLT",
+          "owner_name": "Avion Express Malta",
+          "group": "Avion Express",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "9H-MLB",
+          "type": "A320",
+          "owner_icao": "MLT",
+          "owner_name": "Avion Express Malta",
+          "group": "Avion Express",
+          "total_flights": 4,
+          "total_bh": 7.8,
+          "acmi_flights": 4,
+          "acmi_bh": 7.8,
+          "clients": [
+            {
+              "icao": "ROT",
+              "name": "ROT",
+              "flights": 4,
+              "bh": 7.8
+            }
+          ],
+          "routes": [
+            "LROP-LEMD",
+            "LEMD-LROP",
+            "LROP-LRCL",
+            "LRCL-LROP"
+          ],
+          "flight_log": [
+            {
+              "callsign": "ROT415K",
+              "operator_icao": "ROT",
+              "operator_name": "ROT",
+              "is_acmi": true,
+              "route": "LROP-LEMD",
+              "dep_time": "2026-12-30T07:10:00Z",
+              "arr_time": "2026-12-30T10:41:26Z",
+              "bh": 3.5
+            },
+            {
+              "callsign": "ROT416M",
+              "operator_icao": "ROT",
+              "operator_name": "ROT",
+              "is_acmi": true,
+              "route": "LEMD-LROP",
+              "dep_time": "2026-12-30T12:13:37Z",
+              "arr_time": "2026-12-30T15:12:18Z",
+              "bh": 3.0
+            },
+            {
+              "callsign": "ROT647M",
+              "operator_icao": "ROT",
+              "operator_name": "ROT",
+              "is_acmi": true,
+              "route": "LROP-LRCL",
+              "dep_time": "2026-12-30T16:22:18Z",
+              "arr_time": "2026-12-30T17:02:00Z",
+              "bh": 0.7
+            },
+            {
+              "callsign": "ROT648P",
+              "operator_icao": "ROT",
+              "operator_name": "ROT",
+              "is_acmi": true,
+              "route": "LRCL-LROP",
+              "dep_time": "2026-12-30T17:52:26Z",
+              "arr_time": "2026-12-30T18:26:59Z",
+              "bh": 0.6
+            }
+          ]
+        },
+        {
+          "registration": "9H-MLE",
+          "type": "A320",
+          "owner_icao": "MLT",
+          "owner_name": "Avion Express Malta",
+          "group": "Avion Express",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "9H-MLO",
+          "type": "A320",
+          "owner_icao": "MLT",
+          "owner_name": "Avion Express Malta",
+          "group": "Avion Express",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "9H-MLP",
+          "type": "A320",
+          "owner_icao": "MLT",
+          "owner_name": "Avion Express Malta",
+          "group": "Avion Express",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "9H-MLU",
+          "type": "A320",
+          "owner_icao": "MLT",
+          "owner_name": "Avion Express Malta",
+          "group": "Avion Express",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "9H-MLX",
+          "type": "A320",
+          "owner_icao": "MLT",
+          "owner_name": "Avion Express Malta",
+          "group": "Avion Express",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "9H-MLY",
+          "type": "A320",
+          "owner_icao": "MLT",
+          "owner_name": "Avion Express Malta",
+          "group": "Avion Express",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "9H-SWA",
+          "type": "A320",
+          "owner_icao": "MLT",
+          "owner_name": "Avion Express Malta",
+          "group": "Avion Express",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "9H-SWB",
+          "type": "A320",
+          "owner_icao": "MLT",
+          "owner_name": "Avion Express Malta",
+          "group": "Avion Express",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "9H-SWC",
+          "type": "A320",
+          "owner_icao": "MLT",
+          "owner_name": "Avion Express Malta",
+          "group": "Avion Express",
+          "total_flights": 2,
+          "total_bh": 1.4,
+          "acmi_flights": 2,
+          "acmi_bh": 1.4,
+          "clients": [
+            {
+              "icao": "TUX",
+              "name": "TUX",
+              "flights": 2,
+              "bh": 1.4
+            }
+          ],
+          "routes": [
+            "DTTA-LMML",
+            "LMML-DTTA"
+          ],
+          "flight_log": [
+            {
+              "callsign": "TUX1300",
+              "operator_icao": "TUX",
+              "operator_name": "TUX",
+              "is_acmi": true,
+              "route": "DTTA-LMML",
+              "dep_time": "2026-12-30T09:50:11Z",
+              "arr_time": "2026-12-30T10:33:03Z",
+              "bh": 0.7
+            },
+            {
+              "callsign": "TUX1301",
+              "operator_icao": "TUX",
+              "operator_name": "TUX",
+              "is_acmi": true,
+              "route": "LMML-DTTA",
+              "dep_time": "2026-12-30T12:06:03Z",
+              "arr_time": "2026-12-30T12:46:53Z",
+              "bh": 0.7
+            }
+          ]
+        },
+        {
+          "registration": "9H-SWD",
+          "type": "A320",
+          "owner_icao": "MLT",
+          "owner_name": "Avion Express Malta",
+          "group": "Avion Express",
+          "total_flights": 2,
+          "total_bh": 7.2,
+          "acmi_flights": 2,
+          "acmi_bh": 7.2,
+          "clients": [
+            {
+              "icao": "UBG",
+              "name": "UBG",
+              "flights": 2,
+              "bh": 7.2
+            }
+          ],
+          "routes": [
+            "VGHS-VRMM",
+            "VRMM-VGHS"
+          ],
+          "flight_log": [
+            {
+              "callsign": "UBG337",
+              "operator_icao": "UBG",
+              "operator_name": "UBG",
+              "is_acmi": true,
+              "route": "VGHS-VRMM",
+              "dep_time": "2026-12-30T03:46:52Z",
+              "arr_time": "2026-12-30T07:33:04Z",
+              "bh": 3.8
+            },
+            {
+              "callsign": "UBG338",
+              "operator_icao": "UBG",
+              "operator_name": "UBG",
+              "is_acmi": true,
+              "route": "VRMM-VGHS",
+              "dep_time": "2026-12-30T08:53:00Z",
+              "arr_time": "2026-12-30T12:15:02Z",
+              "bh": 3.4
+            }
+          ]
+        },
+        {
+          "registration": "9H-SWE",
+          "type": "A320",
+          "owner_icao": "MLT",
+          "owner_name": "Avion Express Malta",
+          "group": "Avion Express",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "9H-SWF",
+          "type": "A320",
+          "owner_icao": "MLT",
+          "owner_name": "Avion Express Malta",
+          "group": "Avion Express",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "9H-SWG",
+          "type": "A320",
+          "owner_icao": "MLT",
+          "owner_name": "Avion Express Malta",
+          "group": "Avion Express",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "9H-SWJ",
+          "type": "A320",
+          "owner_icao": "MLT",
+          "owner_name": "Avion Express Malta",
+          "group": "Avion Express",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "9H-SWN",
+          "type": "A320",
+          "owner_icao": "MLT",
+          "owner_name": "Avion Express Malta",
+          "group": "Avion Express",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "LY-HMD",
+          "type": "A320",
+          "owner_icao": "HST",
+          "owner_name": "Heston Airlines",
+          "group": "Heston",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "LY-JAM",
+          "type": "A320",
+          "owner_icao": "HST",
+          "owner_name": "Heston Airlines",
+          "group": "Heston",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "LY-MAD",
+          "type": "A320",
+          "owner_icao": "HST",
+          "owner_name": "Heston Airlines",
+          "group": "Heston",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "LY-MAF",
+          "type": "A320",
+          "owner_icao": "HST",
+          "owner_name": "Heston Airlines",
+          "group": "Heston",
+          "total_flights": 2,
+          "total_bh": 9.8,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [
+            "EYVI-HEGN",
+            "HEGN-EETN"
+          ],
+          "flight_log": [
+            {
+              "callsign": "HST6531",
+              "operator_icao": "HST",
+              "operator_name": "Heston Airlines",
+              "is_acmi": false,
+              "route": "EYVI-HEGN",
+              "dep_time": "2026-12-30T02:21:41Z",
+              "arr_time": "2026-12-30T06:32:27Z",
+              "bh": 4.2
+            },
+            {
+              "callsign": "HST3482",
+              "operator_icao": "HST",
+              "operator_name": "Heston Airlines",
+              "is_acmi": false,
+              "route": "HEGN-EETN",
+              "dep_time": "2026-12-30T19:51:01Z",
+              "arr_time": "2026-12-31T01:26:18Z",
+              "bh": 5.6
+            }
+          ]
+        },
+        {
+          "registration": "LY-MAU",
+          "type": "A320",
+          "owner_icao": "HST",
+          "owner_name": "Heston Airlines",
+          "group": "Heston",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "LY-MHL",
+          "type": "A320",
+          "owner_icao": "HST",
+          "owner_name": "Heston Airlines",
+          "group": "Heston",
+          "total_flights": 2,
+          "total_bh": 8.2,
+          "acmi_flights": 2,
+          "acmi_bh": 8.2,
+          "clients": [
+            {
+              "icao": "SYR",
+              "name": "Syrian Arab Airlines",
+              "flights": 2,
+              "bh": 8.2
+            }
+          ],
+          "routes": [
+            "LOWW-OSDI",
+            "OSDI-EHAM"
+          ],
+          "flight_log": [
+            {
+              "callsign": "SYR273",
+              "operator_icao": "SYR",
+              "operator_name": "Syrian Arab Airlines",
+              "is_acmi": true,
+              "route": "LOWW-OSDI",
+              "dep_time": "2026-12-30T10:45:55Z",
+              "arr_time": "2026-12-30T13:47:33Z",
+              "bh": 3.0
+            },
+            {
+              "callsign": "SYR272",
+              "operator_icao": "SYR",
+              "operator_name": "Syrian Arab Airlines",
+              "is_acmi": true,
+              "route": "OSDI-EHAM",
+              "dep_time": "2026-12-30T15:16:03Z",
+              "arr_time": "2026-12-30T20:25:57Z",
+              "bh": 5.2
+            }
+          ]
+        },
+        {
+          "registration": "LY-NRU",
+          "type": "A320",
+          "owner_icao": "HST",
+          "owner_name": "Heston Airlines",
+          "group": "Heston",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "LY-PNG",
+          "type": "A320",
+          "owner_icao": "HST",
+          "owner_name": "Heston Airlines",
+          "group": "Heston",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "LY-VUT",
+          "type": "A320",
+          "owner_icao": "HST",
+          "owner_name": "Heston Airlines",
+          "group": "Heston",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "LY-WSM",
+          "type": "A320",
+          "owner_icao": "HST",
+          "owner_name": "Heston Airlines",
+          "group": "Heston",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "9H-BRB",
+          "type": "A320",
+          "owner_icao": "HOT",
+          "owner_name": "Valletta Airlines",
+          "group": "Heston",
+          "total_flights": 2,
+          "total_bh": 3.4,
+          "acmi_flights": 2,
+          "acmi_bh": 3.4,
+          "clients": [
+            {
+              "icao": "GXA",
+              "name": "GXA",
+              "flights": 2,
+              "bh": 3.4
+            }
+          ],
+          "routes": [
+            "KMIA-MTCH",
+            "MTCH-KFLL"
+          ],
+          "flight_log": [
+            {
+              "callsign": "GXA613",
+              "operator_icao": "GXA",
+              "operator_name": "GXA",
+              "is_acmi": true,
+              "route": "KMIA-MTCH",
+              "dep_time": "2026-12-30T12:40:30Z",
+              "arr_time": "2026-12-30T14:19:50Z",
+              "bh": 1.7
+            },
+            {
+              "callsign": "GXA612",
+              "operator_icao": "GXA",
+              "operator_name": "GXA",
+              "is_acmi": true,
+              "route": "MTCH-KFLL",
+              "dep_time": "2026-12-30T16:53:39Z",
+              "arr_time": "2026-12-30T18:37:18Z",
+              "bh": 1.7
+            }
+          ]
+        },
+        {
+          "registration": "9H-FJI",
+          "type": "A320",
+          "owner_icao": "HOT",
+          "owner_name": "Valletta Airlines",
+          "group": "Heston",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "9H-NZL",
+          "type": "A320",
+          "owner_icao": "HOT",
+          "owner_name": "Valletta Airlines",
+          "group": "Heston",
+          "total_flights": 1,
+          "total_bh": 4.3,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [
+            "EVRA-HESH"
+          ],
+          "flight_log": [
+            {
+              "callsign": "HST4961",
+              "operator_icao": "HST",
+              "operator_name": "Heston Airlines",
+              "is_acmi": false,
+              "route": "EVRA-HESH",
+              "dep_time": "2026-12-30T05:06:41Z",
+              "arr_time": "2026-12-30T09:26:29Z",
+              "bh": 4.3
+            }
+          ]
+        },
+        {
+          "registration": "9H-REU",
+          "type": "A320",
+          "owner_icao": "HOT",
+          "owner_name": "Valletta Airlines",
+          "group": "Heston",
+          "total_flights": 2,
+          "total_bh": 6.8,
+          "acmi_flights": 2,
+          "acmi_bh": 6.8,
+          "clients": [
+            {
+              "icao": "GXA",
+              "name": "GXA",
+              "flights": 2,
+              "bh": 6.8
+            }
+          ],
+          "routes": [
+            "KFLL-KBOS",
+            "KBOS-MTCH"
+          ],
+          "flight_log": [
+            {
+              "callsign": "GXA192",
+              "operator_icao": "GXA",
+              "operator_name": "GXA",
+              "is_acmi": true,
+              "route": "KFLL-KBOS",
+              "dep_time": "2026-12-30T00:02:54Z",
+              "arr_time": "2026-12-30T02:46:21Z",
+              "bh": 2.7
+            },
+            {
+              "callsign": "GXA623",
+              "operator_icao": "GXA",
+              "operator_name": "GXA",
+              "is_acmi": true,
+              "route": "KBOS-MTCH",
+              "dep_time": "2026-12-30T16:54:26Z",
+              "arr_time": "2026-12-30T20:59:42Z",
+              "bh": 4.1
+            }
+          ]
+        },
+        {
+          "registration": "9H-SEY",
+          "type": "A320",
+          "owner_icao": "HOT",
+          "owner_name": "Valletta Airlines",
+          "group": "Heston",
+          "total_flights": 1,
+          "total_bh": 1.8,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [
+            "LYBE-EYKA"
+          ],
+          "flight_log": [
+            {
+              "callsign": "HST739",
+              "operator_icao": "HST",
+              "operator_name": "Heston Airlines",
+              "is_acmi": false,
+              "route": "LYBE-EYKA",
+              "dep_time": "2026-12-30T11:36:43Z",
+              "arr_time": "2026-12-30T13:24:36Z",
+              "bh": 1.8
+            }
+          ]
+        },
+        {
+          "registration": "9H-TRI",
+          "type": "A320",
+          "owner_icao": "HOT",
+          "owner_name": "Valletta Airlines",
+          "group": "Heston",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "LY-CAP",
+          "type": "A320",
+          "owner_icao": "GJT",
+          "owner_name": "GetJet Airlines",
+          "group": "GetJet",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "LY-DAE",
+          "type": "A320",
+          "owner_icao": "GJT",
+          "owner_name": "GetJet Airlines",
+          "group": "GetJet",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "LY-EKB",
+          "type": "A320",
+          "owner_icao": "GJT",
+          "owner_name": "GetJet Airlines",
+          "group": "GetJet",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "LY-FAS",
+          "type": "A320",
+          "owner_icao": "GJT",
+          "owner_name": "GetJet Airlines",
+          "group": "GetJet",
+          "total_flights": 3,
+          "total_bh": 7.6,
+          "acmi_flights": 3,
+          "acmi_bh": 7.6,
+          "clients": [
+            {
+              "icao": "RWD",
+              "name": "RWD",
+              "flights": 3,
+              "bh": 7.6
+            }
+          ],
+          "routes": [
+            "HRYR-FAOR",
+            "FAOR-FVRG",
+            "FVRG-HRYR"
+          ],
+          "flight_log": [
+            {
+              "callsign": "RWD108",
+              "operator_icao": "RWD",
+              "operator_name": "RWD",
+              "is_acmi": true,
+              "route": "HRYR-FAOR",
+              "dep_time": "2026-12-30T10:21:48Z",
+              "arr_time": "2026-12-30T14:15:04Z",
+              "bh": 3.9
+            },
+            {
+              "callsign": "RWD109",
+              "operator_icao": "RWD",
+              "operator_name": "RWD",
+              "is_acmi": true,
+              "route": "FAOR-FVRG",
+              "dep_time": "2026-12-30T15:52:11Z",
+              "arr_time": "2026-12-30T17:13:26Z",
+              "bh": 1.4
+            },
+            {
+              "callsign": "RWD109",
+              "operator_icao": "RWD",
+              "operator_name": "RWD",
+              "is_acmi": true,
+              "route": "FVRG-HRYR",
+              "dep_time": "2026-12-30T18:23:30Z",
+              "arr_time": "2026-12-30T20:40:11Z",
+              "bh": 2.3
+            }
+          ]
+        },
+        {
+          "registration": "LY-FOX",
+          "type": "A320",
+          "owner_icao": "GJT",
+          "owner_name": "GetJet Airlines",
+          "group": "GetJet",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "LY-GYM",
+          "type": "A320",
+          "owner_icao": "GJT",
+          "owner_name": "GetJet Airlines",
+          "group": "GetJet",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "LY-MAL",
+          "type": "A320",
+          "owner_icao": "GJT",
+          "owner_name": "GetJet Airlines",
+          "group": "GetJet",
+          "total_flights": 5,
+          "total_bh": 9.9,
+          "acmi_flights": 5,
+          "acmi_bh": 9.9,
+          "clients": [
+            {
+              "icao": "ETD",
+              "name": "Etihad Airways",
+              "flights": 5,
+              "bh": 9.9
+            }
+          ],
+          "routes": [
+            "OPLA-OMAA",
+            "OMAA-OPKC",
+            "OPKC-OMAA",
+            "OMAA-HECA",
+            "HECA-OMAA"
+          ],
+          "flight_log": [
+            {
+              "callsign": "ETD7UV",
+              "operator_icao": "ETD",
+              "operator_name": "Etihad Airways",
+              "is_acmi": true,
+              "route": "OPLA-OMAA",
+              "dep_time": "2026-12-29T21:18:25Z",
+              "arr_time": "2026-12-30T00:41:27Z",
+              "bh": 3.4
+            },
+            {
+              "callsign": "ETD5KY",
+              "operator_icao": "ETD",
+              "operator_name": "Etihad Airways",
+              "is_acmi": true,
+              "route": "OMAA-OPKC",
+              "dep_time": "2026-12-30T04:17:31Z",
+              "arr_time": "2026-12-30T05:56:03Z",
+              "bh": 1.6
+            },
+            {
+              "callsign": "ETD9YP",
+              "operator_icao": "ETD",
+              "operator_name": "Etihad Airways",
+              "is_acmi": true,
+              "route": "OPKC-OMAA",
+              "dep_time": "2026-12-30T07:17:48Z",
+              "arr_time": "2026-12-30T09:28:38Z",
+              "bh": 2.2
+            },
+            {
+              "callsign": "ETD6DU",
+              "operator_icao": "ETD",
+              "operator_name": "Etihad Airways",
+              "is_acmi": true,
+              "route": "OMAA-HECA",
+              "dep_time": "2026-12-30T11:04:57Z",
+              "arr_time": null,
+              "bh": 0.0
+            },
+            {
+              "callsign": "ETD1NV",
+              "operator_icao": "ETD",
+              "operator_name": "Etihad Airways",
+              "is_acmi": true,
+              "route": "HECA-OMAA",
+              "dep_time": "2026-12-30T16:47:47Z",
+              "arr_time": "2026-12-30T19:28:26Z",
+              "bh": 2.7
+            }
+          ]
+        },
+        {
+          "registration": "LY-NOW",
+          "type": "A320",
+          "owner_icao": "GJT",
+          "owner_name": "GetJet Airlines",
+          "group": "GetJet",
+          "total_flights": 5,
+          "total_bh": 13.4,
+          "acmi_flights": 5,
+          "acmi_bh": 13.4,
+          "clients": [
+            {
+              "icao": "ETD",
+              "name": "Etihad Airways",
+              "flights": 5,
+              "bh": 13.4
+            }
+          ],
+          "routes": [
+            "OMAA-OPPS",
+            "OPPS-OMAA",
+            "OMAA-OPLA",
+            "OPLA-OMAA",
+            "OMAA-OPKC"
+          ],
+          "flight_log": [
+            {
+              "callsign": "ETD276",
+              "operator_icao": "ETD",
+              "operator_name": "Etihad Airways",
+              "is_acmi": true,
+              "route": "OMAA-OPPS",
+              "dep_time": "2026-12-29T23:18:58Z",
+              "arr_time": "2026-12-30T01:54:32Z",
+              "bh": 2.6
+            },
+            {
+              "callsign": "ETD277",
+              "operator_icao": "ETD",
+              "operator_name": "Etihad Airways",
+              "is_acmi": true,
+              "route": "OPPS-OMAA",
+              "dep_time": "2026-12-30T03:07:50Z",
+              "arr_time": "2026-12-30T06:14:14Z",
+              "bh": 3.1
+            },
+            {
+              "callsign": "ETD92M",
+              "operator_icao": "ETD",
+              "operator_name": "Etihad Airways",
+              "is_acmi": true,
+              "route": "OMAA-OPLA",
+              "dep_time": "2026-12-30T10:22:32Z",
+              "arr_time": "2026-12-30T13:00:30Z",
+              "bh": 2.6
+            },
+            {
+              "callsign": "ETD22M",
+              "operator_icao": "ETD",
+              "operator_name": "Etihad Airways",
+              "is_acmi": true,
+              "route": "OPLA-OMAA",
+              "dep_time": "2026-12-30T14:37:05Z",
+              "arr_time": "2026-12-30T18:05:05Z",
+              "bh": 3.5
+            },
+            {
+              "callsign": "ETD5FJ",
+              "operator_icao": "ETD",
+              "operator_name": "Etihad Airways",
+              "is_acmi": true,
+              "route": "OMAA-OPKC",
+              "dep_time": "2026-12-30T20:12:34Z",
+              "arr_time": "2026-12-30T21:50:25Z",
+              "bh": 1.6
+            }
+          ]
+        },
+        {
+          "registration": "LY-TAP",
+          "type": "A320",
+          "owner_icao": "GJT",
+          "owner_name": "GetJet Airlines",
+          "group": "GetJet",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "LY-TEN",
+          "type": "A320",
+          "owner_icao": "GJT",
+          "owner_name": "GetJet Airlines",
+          "group": "GetJet",
+          "total_flights": 5,
+          "total_bh": 7.5,
+          "acmi_flights": 5,
+          "acmi_bh": 7.5,
+          "clients": [
+            {
+              "icao": "ETD",
+              "name": "Etihad Airways",
+              "flights": 5,
+              "bh": 7.5
+            }
+          ],
+          "routes": [
+            "OPKC-OMAA",
+            "OMAA-OOMS",
+            "OOMS-OMAA",
+            "OMAA-OPKC"
+          ],
+          "flight_log": [
+            {
+              "callsign": "ETD3SQ",
+              "operator_icao": "ETD",
+              "operator_name": "Etihad Airways",
+              "is_acmi": true,
+              "route": "OPKC-OMAA",
+              "dep_time": "2026-12-30T00:22:00Z",
+              "arr_time": "2026-12-30T02:30:34Z",
+              "bh": 2.1
+            },
+            {
+              "callsign": "ETD692",
+              "operator_icao": "ETD",
+              "operator_name": "Etihad Airways",
+              "is_acmi": true,
+              "route": "OMAA-OOMS",
+              "dep_time": "2026-12-30T05:41:26Z",
+              "arr_time": "2026-12-30T06:26:02Z",
+              "bh": 0.7
+            },
+            {
+              "callsign": "ETD4XZ",
+              "operator_icao": "ETD",
+              "operator_name": "Etihad Airways",
+              "is_acmi": true,
+              "route": "OOMS-OMAA",
+              "dep_time": "2026-12-30T08:09:15Z",
+              "arr_time": "2026-12-30T09:01:33Z",
+              "bh": 0.9
+            },
+            {
+              "callsign": "ETD5LZ",
+              "operator_icao": "ETD",
+              "operator_name": "Etihad Airways",
+              "is_acmi": true,
+              "route": "OMAA-OPKC",
+              "dep_time": "2026-12-30T10:44:53Z",
+              "arr_time": "2026-12-30T12:18:54Z",
+              "bh": 1.6
+            },
+            {
+              "callsign": "ETD6QA",
+              "operator_icao": "ETD",
+              "operator_name": "Etihad Airways",
+              "is_acmi": true,
+              "route": "OPKC-OMAA",
+              "dep_time": "2026-12-30T16:28:41Z",
+              "arr_time": "2026-12-30T18:39:53Z",
+              "bh": 2.2
+            }
+          ]
+        },
+        {
+          "registration": "LY-WIL",
+          "type": "A320",
+          "owner_icao": "GJT",
+          "owner_name": "GetJet Airlines",
+          "group": "GetJet",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "LY-WIZ",
+          "type": "A320",
+          "owner_icao": "GJT",
+          "owner_name": "GetJet Airlines",
+          "group": "GetJet",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "LY-WSA",
+          "type": "A321",
+          "owner_icao": "GJT",
+          "owner_name": "GetJet Airlines",
+          "group": "GetJet",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "LY-CIN",
+          "type": "B738",
+          "owner_icao": "GJT",
+          "owner_name": "GetJet Airlines",
+          "group": "GetJet",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "LY-DUE",
+          "type": "B738",
+          "owner_icao": "GJT",
+          "owner_name": "GetJet Airlines",
+          "group": "GetJet",
+          "total_flights": 4,
+          "total_bh": 11.6,
+          "acmi_flights": 4,
+          "acmi_bh": 11.6,
+          "clients": [
+            {
+              "icao": "FKH",
+              "name": "FKH",
+              "flights": 4,
+              "bh": 11.6
+            }
+          ],
+          "routes": [
+            "UZSK-OEMA",
+            "OEMA-UZNU",
+            "UZNU-UZTT",
+            "UZTT-UZST"
+          ],
+          "flight_log": [
+            {
+              "callsign": "FKH7605",
+              "operator_icao": "FKH",
+              "operator_name": "FKH",
+              "is_acmi": true,
+              "route": "UZSK-OEMA",
+              "dep_time": "2026-12-30T02:24:20Z",
+              "arr_time": "2026-12-30T07:34:36Z",
+              "bh": 5.2
+            },
+            {
+              "callsign": "FKH7002",
+              "operator_icao": "FKH",
+              "operator_name": "FKH",
+              "is_acmi": true,
+              "route": "OEMA-UZNU",
+              "dep_time": "2026-12-30T10:05:53Z",
+              "arr_time": "2026-12-30T14:31:24Z",
+              "bh": 4.4
+            },
+            {
+              "callsign": "FKH1002",
+              "operator_icao": "FKH",
+              "operator_name": "FKH",
+              "is_acmi": true,
+              "route": "UZNU-UZTT",
+              "dep_time": "2026-12-30T15:37:45Z",
+              "arr_time": "2026-12-30T16:44:33Z",
+              "bh": 1.1
+            },
+            {
+              "callsign": "FKH1911",
+              "operator_icao": "FKH",
+              "operator_name": "FKH",
+              "is_acmi": true,
+              "route": "UZTT-UZST",
+              "dep_time": "2026-12-30T18:09:49Z",
+              "arr_time": "2026-12-30T19:02:40Z",
+              "bh": 0.9
+            }
+          ]
+        },
+        {
+          "registration": "LY-KUA",
+          "type": "B738",
+          "owner_icao": "GJT",
+          "owner_name": "GetJet Airlines",
+          "group": "GetJet",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "LY-SEI",
+          "type": "B738",
+          "owner_icao": "GJT",
+          "owner_name": "GetJet Airlines",
+          "group": "GetJet",
+          "total_flights": 7,
+          "total_bh": 10.6,
+          "acmi_flights": 7,
+          "acmi_bh": 10.6,
+          "clients": [
+            {
+              "icao": "SZN",
+              "name": "Air Senegal",
+              "flights": 7,
+              "bh": 10.6
+            }
+          ],
+          "routes": [
+            "GUCY-GOBD",
+            "GOBD-GMMN",
+            "GMMN-GOBD",
+            "GOBD-GOGS",
+            "GOGS-GOBD",
+            "GOBD-GUCY"
+          ],
+          "flight_log": [
+            {
+              "callsign": "SZN216",
+              "operator_icao": "SZN",
+              "operator_name": "Air Senegal",
+              "is_acmi": true,
+              "route": "GUCY-GOBD",
+              "dep_time": "2026-12-29T23:44:00Z",
+              "arr_time": "2026-12-30T00:51:08Z",
+              "bh": 1.1
+            },
+            {
+              "callsign": "SZN331",
+              "operator_icao": "SZN",
+              "operator_name": "Air Senegal",
+              "is_acmi": true,
+              "route": "GOBD-GMMN",
+              "dep_time": "2026-12-30T04:25:18Z",
+              "arr_time": "2026-12-30T07:20:52Z",
+              "bh": 2.9
+            },
+            {
+              "callsign": "SZN332",
+              "operator_icao": "SZN",
+              "operator_name": "Air Senegal",
+              "is_acmi": true,
+              "route": "GMMN-GOBD",
+              "dep_time": "2026-12-30T09:26:51Z",
+              "arr_time": "2026-12-30T12:43:32Z",
+              "bh": 3.3
+            },
+            {
+              "callsign": "SZN105",
+              "operator_icao": "SZN",
+              "operator_name": "Air Senegal",
+              "is_acmi": true,
+              "route": "GOBD-GOGS",
+              "dep_time": "2026-12-30T15:29:13Z",
+              "arr_time": "2026-12-30T16:07:00Z",
+              "bh": 0.6
+            },
+            {
+              "callsign": "SZN105",
+              "operator_icao": "SZN",
+              "operator_name": "Air Senegal",
+              "is_acmi": true,
+              "route": "GOGS-GOBD",
+              "dep_time": "2026-12-30T16:59:52Z",
+              "arr_time": "2026-12-30T17:30:59Z",
+              "bh": 0.5
+            },
+            {
+              "callsign": "SZN209",
+              "operator_icao": "SZN",
+              "operator_name": "Air Senegal",
+              "is_acmi": true,
+              "route": "GOBD-GUCY",
+              "dep_time": "2026-12-30T18:56:38Z",
+              "arr_time": "2026-12-30T20:01:44Z",
+              "bh": 1.1
+            },
+            {
+              "callsign": "SZN210",
+              "operator_icao": "SZN",
+              "operator_name": "Air Senegal",
+              "is_acmi": true,
+              "route": "GUCY-GOBD",
+              "dep_time": "2026-12-30T21:12:06Z",
+              "arr_time": "2026-12-30T22:15:50Z",
+              "bh": 1.1
+            }
+          ]
+        },
+        {
+          "registration": "LY-TUI",
+          "type": "B738",
+          "owner_icao": "GJT",
+          "owner_name": "GetJet Airlines",
+          "group": "GetJet",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "LY-UNO",
+          "type": "B738",
+          "owner_icao": "GJT",
+          "owner_name": "GetJet Airlines",
+          "group": "GetJet",
+          "total_flights": 4,
+          "total_bh": 7.0,
+          "acmi_flights": 4,
+          "acmi_bh": 7.0,
+          "clients": [
+            {
+              "icao": "SZN",
+              "name": "Air Senegal",
+              "flights": 4,
+              "bh": 7.0
+            }
+          ],
+          "routes": [
+            "GOBD-DIAP",
+            "DIAP-DBBB",
+            "DBBB-DIAP",
+            "DIAP-GOBD"
+          ],
+          "flight_log": [
+            {
+              "callsign": "SZN305",
+              "operator_icao": "SZN",
+              "operator_name": "Air Senegal",
+              "is_acmi": true,
+              "route": "GOBD-DIAP",
+              "dep_time": "2026-12-30T08:28:55Z",
+              "arr_time": "2026-12-30T10:46:33Z",
+              "bh": 2.3
+            },
+            {
+              "callsign": "SZN305",
+              "operator_icao": "SZN",
+              "operator_name": "Air Senegal",
+              "is_acmi": true,
+              "route": "DIAP-DBBB",
+              "dep_time": "2026-12-30T12:15:31Z",
+              "arr_time": "2026-12-30T13:21:52Z",
+              "bh": 1.1
+            },
+            {
+              "callsign": "SZN306",
+              "operator_icao": "SZN",
+              "operator_name": "Air Senegal",
+              "is_acmi": true,
+              "route": "DBBB-DIAP",
+              "dep_time": "2026-12-30T14:35:21Z",
+              "arr_time": "2026-12-30T15:37:00Z",
+              "bh": 1.0
+            },
+            {
+              "callsign": "SZN306",
+              "operator_icao": "SZN",
+              "operator_name": "Air Senegal",
+              "is_acmi": true,
+              "route": "DIAP-GOBD",
+              "dep_time": "2026-12-30T16:51:21Z",
+              "arr_time": "2026-12-30T19:28:02Z",
+              "bh": 2.6
+            }
+          ]
+        },
+        {
+          "registration": "9H-GTS",
+          "type": "A320",
+          "owner_icao": "GJM",
+          "owner_name": "GetJet Airlines Malta",
+          "group": "GetJet",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "SP-ENG",
+          "type": "B738",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "SP-ENL",
+          "type": "B738",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 4,
+          "total_bh": 6.2,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [
+            "EPKT-LDZA",
+            "LDZA-LPPR",
+            "LPPR-LPMA",
+            "LPMA-LPPS"
+          ],
+          "flight_log": [
+            {
+              "callsign": "ENT7BF",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "EPKT-LDZA",
+              "dep_time": "2026-12-30T04:04:55Z",
+              "arr_time": "2026-12-30T05:02:40Z",
+              "bh": 1.0
+            },
+            {
+              "callsign": "ENT4NM",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "LDZA-LPPR",
+              "dep_time": "2026-12-30T06:30:47Z",
+              "arr_time": "2026-12-30T09:44:34Z",
+              "bh": 3.2
+            },
+            {
+              "callsign": "ENT5PZ",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "LPPR-LPMA",
+              "dep_time": "2026-12-30T11:08:35Z",
+              "arr_time": "2026-12-30T12:55:02Z",
+              "bh": 1.8
+            },
+            {
+              "callsign": "ENT4EA",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "LPMA-LPPS",
+              "dep_time": "2026-12-30T13:57:00Z",
+              "arr_time": "2026-12-30T14:10:31Z",
+              "bh": 0.2
+            }
+          ]
+        },
+        {
+          "registration": "SP-ENM",
+          "type": "B738",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 2,
+          "total_bh": 8.6,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [
+            "EPWA-HEGN",
+            "HEGN-HTZA"
+          ],
+          "flight_log": [
+            {
+              "callsign": "ENT7883",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "EPWA-HEGN",
+              "dep_time": "2026-12-30T09:04:44Z",
+              "arr_time": "2026-12-30T12:49:31Z",
+              "bh": 3.7
+            },
+            {
+              "callsign": "ENT7883",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "HEGN-HTZA",
+              "dep_time": "2026-12-30T14:04:55Z",
+              "arr_time": "2026-12-30T18:56:35Z",
+              "bh": 4.9
+            }
+          ]
+        },
+        {
+          "registration": "SP-ENN",
+          "type": "B738",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "SP-ENO",
+          "type": "B738",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "SP-ENP",
+          "type": "B738",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "SP-ENQ",
+          "type": "B738",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 4,
+          "total_bh": 13.8,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [
+            "HEMA-EPPO",
+            "EPPO-HEGN",
+            "HEGN-HTZA",
+            "HTZA-HEGN"
+          ],
+          "flight_log": [
+            {
+              "callsign": "ENT4434",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "HEMA-EPPO",
+              "dep_time": "2026-12-29T23:03:58Z",
+              "arr_time": "2026-12-30T04:16:52Z",
+              "bh": 5.2
+            },
+            {
+              "callsign": "ENT7355",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "EPPO-HEGN",
+              "dep_time": "2026-12-30T07:29:15Z",
+              "arr_time": "2026-12-30T11:11:54Z",
+              "bh": 3.7
+            },
+            {
+              "callsign": "ENT7355",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "HEGN-HTZA",
+              "dep_time": "2026-12-30T13:14:23Z",
+              "arr_time": "2026-12-30T18:05:56Z",
+              "bh": 4.9
+            },
+            {
+              "callsign": "ENT7356",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "HTZA-HEGN",
+              "dep_time": "2026-12-30T19:43:21Z",
+              "arr_time": null,
+              "bh": 0.0
+            }
+          ]
+        },
+        {
+          "registration": "SP-ENR",
+          "type": "B738",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "SP-ENT",
+          "type": "B738",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "SP-ENU",
+          "type": "B738",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 3,
+          "total_bh": 20.1,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [
+            "EPWR-HEGN",
+            "HEGN-HKMO",
+            "HKMO-EPWR"
+          ],
+          "flight_log": [
+            {
+              "callsign": "ENT1185",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "EPWR-HEGN",
+              "dep_time": "2026-12-30T02:15:17Z",
+              "arr_time": "2026-12-30T05:52:12Z",
+              "bh": 3.6
+            },
+            {
+              "callsign": "ENT1185",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "HEGN-HKMO",
+              "dep_time": "2026-12-30T07:18:55Z",
+              "arr_time": "2026-12-30T11:54:10Z",
+              "bh": 4.6
+            },
+            {
+              "callsign": "ENT1186",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "HKMO-EPWR",
+              "dep_time": "2026-12-30T13:27:42Z",
+              "arr_time": "2026-12-31T01:20:08Z",
+              "bh": 11.9
+            }
+          ]
+        },
+        {
+          "registration": "SP-ENV",
+          "type": "B738",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 2,
+          "total_bh": 8.4,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [
+            "EPPO-HEGN",
+            "HEGN-EPPO"
+          ],
+          "flight_log": [
+            {
+              "callsign": "ENT4323",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "EPPO-HEGN",
+              "dep_time": "2026-12-30T05:20:03Z",
+              "arr_time": "2026-12-30T09:04:28Z",
+              "bh": 3.7
+            },
+            {
+              "callsign": "ENT4324",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "HEGN-EPPO",
+              "dep_time": "2026-12-30T10:27:30Z",
+              "arr_time": "2026-12-30T15:06:37Z",
+              "bh": 4.7
+            }
+          ]
+        },
+        {
+          "registration": "SP-ENW",
+          "type": "B738",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 4,
+          "total_bh": 16.2,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [
+            "EPKT-HEGN",
+            "HEGN-EPWR",
+            "EPWR-HEGN",
+            "HEGN-EPKT"
+          ],
+          "flight_log": [
+            {
+              "callsign": "ENT4125",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "EPKT-HEGN",
+              "dep_time": "2026-12-30T01:54:39Z",
+              "arr_time": "2026-12-30T05:21:48Z",
+              "bh": 3.5
+            },
+            {
+              "callsign": "ENT4052",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "HEGN-EPWR",
+              "dep_time": "2026-12-30T06:53:09Z",
+              "arr_time": "2026-12-30T11:30:21Z",
+              "bh": 4.6
+            },
+            {
+              "callsign": "ENT4051",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "EPWR-HEGN",
+              "dep_time": "2026-12-30T15:18:30Z",
+              "arr_time": "2026-12-30T19:01:00Z",
+              "bh": 3.7
+            },
+            {
+              "callsign": "ENT4126",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "HEGN-EPKT",
+              "dep_time": "2026-12-30T20:48:43Z",
+              "arr_time": "2026-12-31T01:12:14Z",
+              "bh": 4.4
+            }
+          ]
+        },
+        {
+          "registration": "SP-ENX",
+          "type": "B738",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 2,
+          "total_bh": 8.3,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [
+            "EPWA-HEGN",
+            "HEGN-HKMO"
+          ],
+          "flight_log": [
+            {
+              "callsign": "ENT5353",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "EPWA-HEGN",
+              "dep_time": "2026-12-30T10:39:54Z",
+              "arr_time": "2026-12-30T14:20:35Z",
+              "bh": 3.7
+            },
+            {
+              "callsign": "ENT5353",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "HEGN-HKMO",
+              "dep_time": "2026-12-30T15:46:00Z",
+              "arr_time": "2026-12-30T20:19:55Z",
+              "bh": 4.6
+            }
+          ]
+        },
+        {
+          "registration": "SP-ENY",
+          "type": "B738",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "SP-ENZ",
+          "type": "B738",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "SP-ESA",
+          "type": "B738",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 3,
+          "total_bh": 4.5,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [
+            "HEGN-EPWA",
+            "EPWA-HEMA",
+            "HEMA-EPWA"
+          ],
+          "flight_log": [
+            {
+              "callsign": "ENT7040",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "HEGN-EPWA",
+              "dep_time": "2026-12-30T01:16:54Z",
+              "arr_time": "2026-12-30T05:48:14Z",
+              "bh": 4.5
+            },
+            {
+              "callsign": "ENT4533",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "EPWA-HEMA",
+              "dep_time": "2026-12-30T09:03:05Z",
+              "arr_time": null,
+              "bh": 0.0
+            },
+            {
+              "callsign": "ENT4534",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "HEMA-EPWA",
+              "dep_time": null,
+              "arr_time": "2026-12-30T18:49:17Z",
+              "bh": 0.0
+            }
+          ]
+        },
+        {
+          "registration": "SP-ESB",
+          "type": "B738",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 4,
+          "total_bh": 18.9,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [
+            "EPWR-HEGN",
+            "HEGN-HTZA",
+            "HTZA-HEGN",
+            "HEGN-EPWR"
+          ],
+          "flight_log": [
+            {
+              "callsign": "ENT7221",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "EPWR-HEGN",
+              "dep_time": "2026-12-30T01:29:16Z",
+              "arr_time": "2026-12-30T05:05:16Z",
+              "bh": 3.6
+            },
+            {
+              "callsign": "ENT7221",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "HEGN-HTZA",
+              "dep_time": "2026-12-30T06:31:09Z",
+              "arr_time": "2026-12-30T11:38:11Z",
+              "bh": 5.1
+            },
+            {
+              "callsign": "ENT7222",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "HTZA-HEGN",
+              "dep_time": "2026-12-30T12:59:59Z",
+              "arr_time": "2026-12-30T18:39:42Z",
+              "bh": 5.7
+            },
+            {
+              "callsign": "ENT7222",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "HEGN-EPWR",
+              "dep_time": "2026-12-30T20:02:42Z",
+              "arr_time": "2026-12-31T00:31:56Z",
+              "bh": 4.5
+            }
+          ]
+        },
+        {
+          "registration": "SP-ESC",
+          "type": "B738",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "SP-ESD",
+          "type": "B738",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "SP-ESE",
+          "type": "B738",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 4,
+          "total_bh": 18.6,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [
+            "EPGD-HEGN",
+            "HEGN-HKMO",
+            "HKMO-HEGN",
+            "HEGN-EPGD"
+          ],
+          "flight_log": [
+            {
+              "callsign": "ENT1647",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "EPGD-HEGN",
+              "dep_time": "2026-12-30T02:24:59Z",
+              "arr_time": "2026-12-30T06:23:33Z",
+              "bh": 4.0
+            },
+            {
+              "callsign": "ENT1647",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "HEGN-HKMO",
+              "dep_time": "2026-12-30T07:45:59Z",
+              "arr_time": "2026-12-30T12:19:39Z",
+              "bh": 4.6
+            },
+            {
+              "callsign": "ENT1648",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "HKMO-HEGN",
+              "dep_time": "2026-12-30T13:38:56Z",
+              "arr_time": "2026-12-30T18:52:27Z",
+              "bh": 5.2
+            },
+            {
+              "callsign": "ENT1648",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "HEGN-EPGD",
+              "dep_time": "2026-12-30T20:20:15Z",
+              "arr_time": "2026-12-31T01:08:53Z",
+              "bh": 4.8
+            }
+          ]
+        },
+        {
+          "registration": "SP-ESF",
+          "type": "B738",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 3,
+          "total_bh": 11.6,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [
+            "EPGD-HEGN",
+            "HEGN-EPRZ",
+            "EPRZ-HEGN"
+          ],
+          "flight_log": [
+            {
+              "callsign": "ENT4037",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "EPGD-HEGN",
+              "dep_time": "2026-12-30T02:18:58Z",
+              "arr_time": "2026-12-30T06:09:46Z",
+              "bh": 3.8
+            },
+            {
+              "callsign": "ENT4858",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "HEGN-EPRZ",
+              "dep_time": "2026-12-30T08:00:51Z",
+              "arr_time": "2026-12-30T12:13:30Z",
+              "bh": 4.2
+            },
+            {
+              "callsign": "ENT4857",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "EPRZ-HEGN",
+              "dep_time": "2026-12-30T16:38:26Z",
+              "arr_time": "2026-12-30T20:12:24Z",
+              "bh": 3.6
+            }
+          ]
+        },
+        {
+          "registration": "SP-ESG",
+          "type": "B738",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 3,
+          "total_bh": 14.5,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [
+            "EPGD-HEGN",
+            "HEGN-HTZA",
+            "HTZA-HEGN"
+          ],
+          "flight_log": [
+            {
+              "callsign": "ENT5647",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "EPGD-HEGN",
+              "dep_time": "2026-12-30T02:43:20Z",
+              "arr_time": "2026-12-30T06:36:32Z",
+              "bh": 3.9
+            },
+            {
+              "callsign": "ENT5647",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "HEGN-HTZA",
+              "dep_time": "2026-12-30T08:08:22Z",
+              "arr_time": "2026-12-30T13:17:15Z",
+              "bh": 5.1
+            },
+            {
+              "callsign": "ENT7134",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "HTZA-HEGN",
+              "dep_time": "2026-12-30T14:58:00Z",
+              "arr_time": "2026-12-30T20:27:51Z",
+              "bh": 5.5
+            }
+          ]
+        },
+        {
+          "registration": "SP-ESH",
+          "type": "B738",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 3,
+          "total_bh": 8.7,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [
+            "EPKT-HEGN",
+            "HEGN-HTZA",
+            "HTZA-HEGN"
+          ],
+          "flight_log": [
+            {
+              "callsign": "ENT5069",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "EPKT-HEGN",
+              "dep_time": "2026-12-30T04:14:28Z",
+              "arr_time": "2026-12-30T07:43:35Z",
+              "bh": 3.5
+            },
+            {
+              "callsign": "ENT5069",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "HEGN-HTZA",
+              "dep_time": "2026-12-30T09:50:34Z",
+              "arr_time": null,
+              "bh": 0.0
+            },
+            {
+              "callsign": "ENT5070",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "HTZA-HEGN",
+              "dep_time": "2026-12-30T16:09:43Z",
+              "arr_time": "2026-12-30T21:24:40Z",
+              "bh": 5.2
+            }
+          ]
+        },
+        {
+          "registration": "SP-ESI",
+          "type": "B738",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 2,
+          "total_bh": 6.4,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [
+            "EGBB-EFET",
+            "EFET-EGGD"
+          ],
+          "flight_log": [
+            {
+              "callsign": "ENT3057",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "EGBB-EFET",
+              "dep_time": "2026-12-30T10:23:26Z",
+              "arr_time": "2026-12-30T13:16:17Z",
+              "bh": 2.9
+            },
+            {
+              "callsign": "ENT3058",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "EFET-EGGD",
+              "dep_time": "2026-12-30T14:53:29Z",
+              "arr_time": "2026-12-30T18:22:09Z",
+              "bh": 3.5
+            }
+          ]
+        },
+        {
+          "registration": "SP-ESK",
+          "type": "B738",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 4,
+          "total_bh": 4.2,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [
+            "EPKT-HEMA",
+            "HEMA-EPLB",
+            "EPLB-HEMA",
+            "HEMA-EPKT"
+          ],
+          "flight_log": [
+            {
+              "callsign": "ENT4769",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "EPKT-HEMA",
+              "dep_time": "2026-12-30T01:42:47Z",
+              "arr_time": null,
+              "bh": 0.0
+            },
+            {
+              "callsign": "ENT4868",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "HEMA-EPLB",
+              "dep_time": null,
+              "arr_time": "2026-12-30T11:29:51Z",
+              "bh": 0.0
+            },
+            {
+              "callsign": "ENT4867",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "EPLB-HEMA",
+              "dep_time": "2026-12-30T13:37:01Z",
+              "arr_time": "2026-12-30T17:47:50Z",
+              "bh": 4.2
+            },
+            {
+              "callsign": "ENT4770",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "HEMA-EPKT",
+              "dep_time": null,
+              "arr_time": "2026-12-30T23:24:27Z",
+              "bh": 0.0
+            }
+          ]
+        },
+        {
+          "registration": "SP-ESQ",
+          "type": "B738",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 2,
+          "total_bh": 8.6,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [
+            "EPWA-HEGN",
+            "HEGN-HTZA"
+          ],
+          "flight_log": [
+            {
+              "callsign": "ENT5003",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "EPWA-HEGN",
+              "dep_time": "2026-12-30T09:06:59Z",
+              "arr_time": "2026-12-30T12:56:35Z",
+              "bh": 3.8
+            },
+            {
+              "callsign": "ENT5003",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "HEGN-HTZA",
+              "dep_time": "2026-12-30T14:19:40Z",
+              "arr_time": "2026-12-30T19:06:29Z",
+              "bh": 4.8
+            }
+          ]
+        },
+        {
+          "registration": "SP-EXA",
+          "type": "B38M",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "SP-EXB",
+          "type": "B38M",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 1,
+          "total_bh": 0.3,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [
+            "EPKT-LKMT"
+          ],
+          "flight_log": [
+            {
+              "callsign": "ENT1GB",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "EPKT-LKMT",
+              "dep_time": "2026-12-30T08:04:30Z",
+              "arr_time": "2026-12-30T08:22:59Z",
+              "bh": 0.3
+            }
+          ]
+        },
+        {
+          "registration": "SP-EXC",
+          "type": "B38M",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "SP-EXD",
+          "type": "B38M",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "SP-EXE",
+          "type": "B38M",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "SP-EXF",
+          "type": "B38M",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "SP-EXG",
+          "type": "B38M",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "SP-EXH",
+          "type": "B38M",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "SP-EXI",
+          "type": "B38M",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "SP-EXJ",
+          "type": "B38M",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "SP-EXK",
+          "type": "B38M",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 2,
+          "total_bh": 8.5,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [
+            "EPKT-HEGN",
+            "HEGN-HTZA"
+          ],
+          "flight_log": [
+            {
+              "callsign": "ENT7133",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "EPKT-HEGN",
+              "dep_time": "2026-12-30T02:47:34Z",
+              "arr_time": "2026-12-30T06:17:14Z",
+              "bh": 3.5
+            },
+            {
+              "callsign": "ENT7133",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "HEGN-HTZA",
+              "dep_time": "2026-12-30T08:14:41Z",
+              "arr_time": "2026-12-30T13:17:15Z",
+              "bh": 5.0
+            }
+          ]
+        },
+        {
+          "registration": "SP-EXM",
+          "type": "B38M",
+          "owner_icao": "ENT",
+          "owner_name": "Enter Air",
+          "group": "Enter Air",
+          "total_flights": 2,
+          "total_bh": 8.6,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [
+            "EPPO-HEGN",
+            "HEGN-HTZA"
+          ],
+          "flight_log": [
+            {
+              "callsign": "ENT5873",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "EPPO-HEGN",
+              "dep_time": "2026-12-30T06:00:04Z",
+              "arr_time": "2026-12-30T09:48:25Z",
+              "bh": 3.8
+            },
+            {
+              "callsign": "ENT5873",
+              "operator_icao": "ENT",
+              "operator_name": "Enter Air",
+              "is_acmi": false,
+              "route": "HEGN-HTZA",
+              "dep_time": "2026-12-30T11:03:06Z",
+              "arr_time": "2026-12-30T15:49:21Z",
+              "bh": 4.8
+            }
+          ]
+        },
+        {
+          "registration": "OK-SWA",
+          "type": "B38M",
+          "owner_icao": "TVS",
+          "owner_name": "Smartwings",
+          "group": "Smartwings",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "OK-SWB",
+          "type": "B38M",
+          "owner_icao": "TVS",
+          "owner_name": "Smartwings",
+          "group": "Smartwings",
+          "total_flights": 2,
+          "total_bh": 11.9,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [
+            "LKPR-OMDB",
+            "OMDB-LKPR"
+          ],
+          "flight_log": [
+            {
+              "callsign": "TVS7K3",
+              "operator_icao": "TVS",
+              "operator_name": "Smartwings",
+              "is_acmi": false,
+              "route": "LKPR-OMDB",
+              "dep_time": "2026-12-30T09:02:25Z",
+              "arr_time": "2026-12-30T14:15:24Z",
+              "bh": 5.2
+            },
+            {
+              "callsign": "TVS7K2",
+              "operator_icao": "TVS",
+              "operator_name": "Smartwings",
+              "is_acmi": false,
+              "route": "OMDB-LKPR",
+              "dep_time": "2026-12-30T16:25:28Z",
+              "arr_time": "2026-12-30T23:07:36Z",
+              "bh": 6.7
+            }
+          ]
+        },
+        {
+          "registration": "OK-SWC",
+          "type": "B38M",
+          "owner_icao": "TVS",
+          "owner_name": "Smartwings",
+          "group": "Smartwings",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "OK-SWD",
+          "type": "B38M",
+          "owner_icao": "TVS",
+          "owner_name": "Smartwings",
+          "group": "Smartwings",
+          "total_flights": 4,
+          "total_bh": 13.2,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [
+            "LKPR-LLBG",
+            "LLBG-LKPR",
+            "LKPR-LPPT",
+            "LPPT-LKPR"
+          ],
+          "flight_log": [
+            {
+              "callsign": "TVS86L",
+              "operator_icao": "TVS",
+              "operator_name": "Smartwings",
+              "is_acmi": false,
+              "route": "LKPR-LLBG",
+              "dep_time": "2026-12-29T23:05:18Z",
+              "arr_time": "2026-12-30T02:07:39Z",
+              "bh": 3.0
+            },
+            {
+              "callsign": "TVS87M",
+              "operator_icao": "TVS",
+              "operator_name": "Smartwings",
+              "is_acmi": false,
+              "route": "LLBG-LKPR",
+              "dep_time": "2026-12-30T04:02:10Z",
+              "arr_time": "2026-12-30T08:06:01Z",
+              "bh": 4.1
+            },
+            {
+              "callsign": "TVS8NK",
+              "operator_icao": "TVS",
+              "operator_name": "Smartwings",
+              "is_acmi": false,
+              "route": "LKPR-LPPT",
+              "dep_time": "2026-12-30T11:19:14Z",
+              "arr_time": "2026-12-30T14:49:44Z",
+              "bh": 3.5
+            },
+            {
+              "callsign": "TVS33T",
+              "operator_icao": "TVS",
+              "operator_name": "Smartwings",
+              "is_acmi": false,
+              "route": "LPPT-LKPR",
+              "dep_time": "2026-12-30T16:21:20Z",
+              "arr_time": "2026-12-30T18:57:20Z",
+              "bh": 2.6
+            }
+          ]
+        },
+        {
+          "registration": "OK-SWE",
+          "type": "B38M",
+          "owner_icao": "TVS",
+          "owner_name": "Smartwings",
+          "group": "Smartwings",
+          "total_flights": 2,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": [
+            {
+              "callsign": null,
+              "operator_icao": null,
+              "operator_name": null,
+              "is_acmi": false,
+              "route": null,
+              "dep_time": null,
+              "arr_time": null,
+              "bh": 0.0
+            },
+            {
+              "callsign": null,
+              "operator_icao": null,
+              "operator_name": null,
+              "is_acmi": false,
+              "route": null,
+              "dep_time": null,
+              "arr_time": null,
+              "bh": 0.0
+            }
+          ]
+        },
+        {
+          "registration": "OK-SWF",
+          "type": "B38M",
+          "owner_icao": "TVS",
+          "owner_name": "Smartwings",
+          "group": "Smartwings",
+          "total_flights": 2,
+          "total_bh": 13.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [
+            "LKPR-GVAC",
+            "GVAC-LKPR"
+          ],
+          "flight_log": [
+            {
+              "callsign": "TVS4146",
+              "operator_icao": "TVS",
+              "operator_name": "Smartwings",
+              "is_acmi": false,
+              "route": "LKPR-GVAC",
+              "dep_time": "2026-12-30T12:08:01Z",
+              "arr_time": "2026-12-30T19:11:57Z",
+              "bh": 7.1
+            },
+            {
+              "callsign": "TVS4147",
+              "operator_icao": "TVS",
+              "operator_name": "Smartwings",
+              "is_acmi": false,
+              "route": "GVAC-LKPR",
+              "dep_time": "2026-12-30T20:17:54Z",
+              "arr_time": "2026-12-31T02:10:36Z",
+              "bh": 5.9
+            }
+          ]
+        },
+        {
+          "registration": "OK-SWG",
+          "type": "B38M",
+          "owner_icao": "TVS",
+          "owner_name": "Smartwings",
+          "group": "Smartwings",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "OK-SWH",
+          "type": "B38M",
+          "owner_icao": "TVS",
+          "owner_name": "Smartwings",
+          "group": "Smartwings",
+          "total_flights": 3,
+          "total_bh": 4.4,
+          "acmi_flights": 3,
+          "acmi_bh": 4.4,
+          "clients": [
+            {
+              "icao": "TVP",
+              "name": "Smartwings Poland",
+              "flights": 1,
+              "bh": 4.4
+            },
+            {
+              "icao": "RA",
+              "name": "RA",
+              "flights": 2,
+              "bh": 0.0
+            }
+          ],
+          "routes": [
+            "HEGN-EPKT"
+          ],
+          "flight_log": [
+            {
+              "callsign": "TVP7633",
+              "operator_icao": "TVP",
+              "operator_name": "Smartwings Poland",
+              "is_acmi": true,
+              "route": "HEGN-EPKT",
+              "dep_time": "2026-12-29T23:45:04Z",
+              "arr_time": "2026-12-30T04:10:52Z",
+              "bh": 4.4
+            },
+            {
+              "callsign": "RA67078",
+              "operator_icao": "RA",
+              "operator_name": "RA",
+              "is_acmi": true,
+              "route": null,
+              "dep_time": null,
+              "arr_time": "2026-12-30T07:55:34Z",
+              "bh": 0.0
+            },
+            {
+              "callsign": "RA67078",
+              "operator_icao": "RA",
+              "operator_name": "RA",
+              "is_acmi": true,
+              "route": null,
+              "dep_time": null,
+              "arr_time": null,
+              "bh": 0.0
+            }
+          ]
+        },
+        {
+          "registration": "OK-SWI",
+          "type": "B38M",
+          "owner_icao": "TVS",
+          "owner_name": "Smartwings",
+          "group": "Smartwings",
+          "total_flights": 1,
+          "total_bh": 4.7,
+          "acmi_flights": 1,
+          "acmi_bh": 4.7,
+          "clients": [
+            {
+              "icao": "TVP",
+              "name": "Smartwings Poland",
+              "flights": 1,
+              "bh": 4.7
+            }
+          ],
+          "routes": [
+            "HEGN-EPWA"
+          ],
+          "flight_log": [
+            {
+              "callsign": "TVP7641",
+              "operator_icao": "TVP",
+              "operator_name": "Smartwings Poland",
+              "is_acmi": true,
+              "route": "HEGN-EPWA",
+              "dep_time": "2026-12-30T01:40:53Z",
+              "arr_time": "2026-12-30T06:23:42Z",
+              "bh": 4.7
+            }
+          ]
+        },
+        {
+          "registration": "OK-SWJ",
+          "type": "B38M",
+          "owner_icao": "TVS",
+          "owner_name": "Smartwings",
+          "group": "Smartwings",
+          "total_flights": 1,
+          "total_bh": 4.0,
+          "acmi_flights": 1,
+          "acmi_bh": 4.0,
+          "clients": [
+            {
+              "icao": "TVL",
+              "name": "Travel Service",
+              "flights": 1,
+              "bh": 4.0
+            }
+          ],
+          "routes": [
+            "HEGN-LHBP"
+          ],
+          "flight_log": [
+            {
+              "callsign": "TVL5627",
+              "operator_icao": "TVL",
+              "operator_name": "Travel Service",
+              "is_acmi": true,
+              "route": "HEGN-LHBP",
+              "dep_time": "2026-12-29T21:25:00Z",
+              "arr_time": "2026-12-30T01:22:06Z",
+              "bh": 4.0
+            }
+          ]
+        },
+        {
+          "registration": "OK-TSE",
+          "type": "B738",
+          "owner_icao": "TVS",
+          "owner_name": "Smartwings",
+          "group": "Smartwings",
+          "total_flights": 2,
+          "total_bh": 3.6,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [
+            "LKPR-LFBO",
+            "LFBO-LKPR"
+          ],
+          "flight_log": [
+            {
+              "callsign": "TVS1XV",
+              "operator_icao": "TVS",
+              "operator_name": "Smartwings",
+              "is_acmi": false,
+              "route": "LKPR-LFBO",
+              "dep_time": "2026-12-30T11:04:56Z",
+              "arr_time": "2026-12-30T13:07:06Z",
+              "bh": 2.0
+            },
+            {
+              "callsign": "TVS36A",
+              "operator_icao": "TVS",
+              "operator_name": "Smartwings",
+              "is_acmi": false,
+              "route": "LFBO-LKPR",
+              "dep_time": "2026-12-30T14:13:37Z",
+              "arr_time": "2026-12-30T15:49:37Z",
+              "bh": 1.6
+            }
+          ]
+        },
+        {
+          "registration": "OK-TSF",
+          "type": "B738",
+          "owner_icao": "TVS",
+          "owner_name": "Smartwings",
+          "group": "Smartwings",
+          "total_flights": 2,
+          "total_bh": 3.3,
+          "acmi_flights": 2,
+          "acmi_bh": 3.3,
+          "clients": [
+            {
+              "icao": "TVF",
+              "name": "TVF",
+              "flights": 2,
+              "bh": 3.3
+            }
+          ],
+          "routes": [
+            "LFPO-LIRF",
+            "LIRF-LFPO"
+          ],
+          "flight_log": [
+            {
+              "callsign": "TVF20KA",
+              "operator_icao": "TVF",
+              "operator_name": "TVF",
+              "is_acmi": true,
+              "route": "LFPO-LIRF",
+              "dep_time": "2026-12-30T14:04:17Z",
+              "arr_time": "2026-12-30T15:36:24Z",
+              "bh": 1.5
+            },
+            {
+              "callsign": "TVF35TP",
+              "operator_icao": "TVF",
+              "operator_name": "TVF",
+              "is_acmi": true,
+              "route": "LIRF-LFPO",
+              "dep_time": "2026-12-30T17:01:01Z",
+              "arr_time": "2026-12-30T18:48:14Z",
+              "bh": 1.8
+            }
+          ]
+        },
+        {
+          "registration": "OK-TSO",
+          "type": "B738",
+          "owner_icao": "TVS",
+          "owner_name": "Smartwings",
+          "group": "Smartwings",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "OK-TSU",
+          "type": "B738",
+          "owner_icao": "TVS",
+          "owner_name": "Smartwings",
+          "group": "Smartwings",
+          "total_flights": 2,
+          "total_bh": 3.9,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [
+            "LKPR-LEBL",
+            "LEBL-LKPR"
+          ],
+          "flight_log": [
+            {
+              "callsign": "TVS4PN",
+              "operator_icao": "TVS",
+              "operator_name": "Smartwings",
+              "is_acmi": false,
+              "route": "LKPR-LEBL",
+              "dep_time": "2026-12-30T10:52:12Z",
+              "arr_time": "2026-12-30T12:58:34Z",
+              "bh": 2.1
+            },
+            {
+              "callsign": "TVS49A",
+              "operator_icao": "TVS",
+              "operator_name": "Smartwings",
+              "is_acmi": false,
+              "route": "LEBL-LKPR",
+              "dep_time": "2026-12-30T14:20:41Z",
+              "arr_time": "2026-12-30T16:11:13Z",
+              "bh": 1.8
+            }
+          ]
+        },
+        {
+          "registration": "OK-TSD",
+          "type": "B738",
+          "owner_icao": "TVS",
+          "owner_name": "Smartwings",
+          "group": "Smartwings",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "OK-TVH",
+          "type": "B738",
+          "owner_icao": "TVS",
+          "owner_name": "Smartwings",
+          "group": "Smartwings",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "OK-TVJ",
+          "type": "B738",
+          "owner_icao": "TVS",
+          "owner_name": "Smartwings",
+          "group": "Smartwings",
+          "total_flights": 6,
+          "total_bh": 2.8,
+          "acmi_flights": 6,
+          "acmi_bh": 2.8,
+          "clients": [
+            {
+              "icao": "CRC",
+              "name": "Camair-Co",
+              "flights": 6,
+              "bh": 2.8
+            }
+          ],
+          "routes": [
+            "FKKD-FKYS",
+            "FKYS-FKKR",
+            "FKKR-FKYS",
+            "FKYS-FKKD"
+          ],
+          "flight_log": [
+            {
+              "callsign": "CRC222",
+              "operator_icao": "CRC",
+              "operator_name": "Camair-Co",
+              "is_acmi": true,
+              "route": "FKKD-FKYS",
+              "dep_time": "2026-12-30T09:55:37Z",
+              "arr_time": "2026-12-30T10:25:36Z",
+              "bh": 0.5
+            },
+            {
+              "callsign": "CRC224",
+              "operator_icao": "CRC",
+              "operator_name": "Camair-Co",
+              "is_acmi": true,
+              "route": "FKYS-FKKR",
+              "dep_time": "2026-12-30T11:30:42Z",
+              "arr_time": null,
+              "bh": 0.0
+            },
+            {
+              "callsign": "CRC225",
+              "operator_icao": "CRC",
+              "operator_name": "Camair-Co",
+              "is_acmi": true,
+              "route": "FKKR-FKYS",
+              "dep_time": "2026-12-30T13:59:45Z",
+              "arr_time": "2026-12-30T14:58:32Z",
+              "bh": 1.0
+            },
+            {
+              "callsign": "CRC223",
+              "operator_icao": "CRC",
+              "operator_name": "Camair-Co",
+              "is_acmi": true,
+              "route": "FKYS-FKKD",
+              "dep_time": "2026-12-30T16:02:52Z",
+              "arr_time": "2026-12-30T16:24:32Z",
+              "bh": 0.4
+            },
+            {
+              "callsign": "CRC206",
+              "operator_icao": "CRC",
+              "operator_name": "Camair-Co",
+              "is_acmi": true,
+              "route": "FKKD-FKYS",
+              "dep_time": "2026-12-30T18:18:31Z",
+              "arr_time": "2026-12-30T18:49:22Z",
+              "bh": 0.5
+            },
+            {
+              "callsign": "CRC207",
+              "operator_icao": "CRC",
+              "operator_name": "Camair-Co",
+              "is_acmi": true,
+              "route": "FKYS-FKKD",
+              "dep_time": "2026-12-30T19:52:34Z",
+              "arr_time": "2026-12-30T20:17:35Z",
+              "bh": 0.4
+            }
+          ]
+        },
+        {
+          "registration": "OK-TVL",
+          "type": "B738",
+          "owner_icao": "TVS",
+          "owner_name": "Smartwings",
+          "group": "Smartwings",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "OK-TVR",
+          "type": "B738",
+          "owner_icao": "TVS",
+          "owner_name": "Smartwings",
+          "group": "Smartwings",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "OK-TVS",
+          "type": "B738",
+          "owner_icao": "TVS",
+          "owner_name": "Smartwings",
+          "group": "Smartwings",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "OK-TVT",
+          "type": "B738",
+          "owner_icao": "TVS",
+          "owner_name": "Smartwings",
+          "group": "Smartwings",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "OK-TVU",
+          "type": "B738",
+          "owner_icao": "TVS",
+          "owner_name": "Smartwings",
+          "group": "Smartwings",
+          "total_flights": 4,
+          "total_bh": 8.6,
+          "acmi_flights": 4,
+          "acmi_bh": 8.6,
+          "clients": [
+            {
+              "icao": "TVF",
+              "name": "TVF",
+              "flights": 4,
+              "bh": 8.6
+            }
+          ],
+          "routes": [
+            "LFPO-LICC",
+            "LICC-LFPO",
+            "LFPO-LPPR",
+            "LPPR-LFPO"
+          ],
+          "flight_log": [
+            {
+              "callsign": "TVF38ZW",
+              "operator_icao": "TVF",
+              "operator_name": "TVF",
+              "is_acmi": true,
+              "route": "LFPO-LICC",
+              "dep_time": "2026-12-30T08:40:59Z",
+              "arr_time": "2026-12-30T10:49:23Z",
+              "bh": 2.1
+            },
+            {
+              "callsign": "TVF66BX",
+              "operator_icao": "TVF",
+              "operator_name": "TVF",
+              "is_acmi": true,
+              "route": "LICC-LFPO",
+              "dep_time": "2026-12-30T12:09:45Z",
+              "arr_time": "2026-12-30T14:36:35Z",
+              "bh": 2.4
+            },
+            {
+              "callsign": "TVF52LE",
+              "operator_icao": "TVF",
+              "operator_name": "TVF",
+              "is_acmi": true,
+              "route": "LFPO-LPPR",
+              "dep_time": "2026-12-30T16:11:00Z",
+              "arr_time": "2026-12-30T18:29:08Z",
+              "bh": 2.3
+            },
+            {
+              "callsign": "TVF48AM",
+              "operator_icao": "TVF",
+              "operator_name": "TVF",
+              "is_acmi": true,
+              "route": "LPPR-LFPO",
+              "dep_time": "2026-12-30T19:35:41Z",
+              "arr_time": "2026-12-30T21:24:37Z",
+              "bh": 1.8
+            }
+          ]
+        },
+        {
+          "registration": "OK-TVV",
+          "type": "B738",
+          "owner_icao": "TVS",
+          "owner_name": "Smartwings",
+          "group": "Smartwings",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "G-POWK",
+          "type": "A320",
+          "owner_icao": "AWC",
+          "owner_name": "Titan Airways",
+          "group": "Titan Airways",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "G-POWM",
+          "type": "A320",
+          "owner_icao": "AWC",
+          "owner_name": "Titan Airways",
+          "group": "Titan Airways",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "G-POWN",
+          "type": "A321",
+          "owner_icao": "AWC",
+          "owner_name": "Titan Airways",
+          "group": "Titan Airways",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "G-POWU",
+          "type": "A321",
+          "owner_icao": "AWC",
+          "owner_name": "Titan Airways",
+          "group": "Titan Airways",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "G-GBNI",
+          "type": "A321N",
+          "owner_icao": "AWC",
+          "owner_name": "Titan Airways",
+          "group": "Titan Airways",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "G-OATW",
+          "type": "A321N",
+          "owner_icao": "AWC",
+          "owner_name": "Titan Airways",
+          "group": "Titan Airways",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "G-XATW",
+          "type": "A321N",
+          "owner_icao": "AWC",
+          "owner_name": "Titan Airways",
+          "group": "Titan Airways",
+          "total_flights": 2,
+          "total_bh": 9.5,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [
+            "KMCO-EGSS",
+            "EGSS-LEBL"
+          ],
+          "flight_log": [
+            {
+              "callsign": "AWC673L",
+              "operator_icao": "AWC",
+              "operator_name": "Titan Airways",
+              "is_acmi": false,
+              "route": "KMCO-EGSS",
+              "dep_time": "2026-12-29T23:21:31Z",
+              "arr_time": "2026-12-30T06:56:49Z",
+              "bh": 7.6
+            },
+            {
+              "callsign": "AWC674L",
+              "operator_icao": "AWC",
+              "operator_name": "Titan Airways",
+              "is_acmi": false,
+              "route": "EGSS-LEBL",
+              "dep_time": "2026-12-30T15:13:03Z",
+              "arr_time": "2026-12-30T17:07:29Z",
+              "bh": 1.9
+            }
+          ]
+        },
+        {
+          "registration": "G-POWX",
+          "type": "E190",
+          "owner_icao": "AWC",
+          "owner_name": "Titan Airways",
+          "group": "Titan Airways",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "9H-ZTB",
+          "type": "A321F",
+          "owner_icao": "TMT",
+          "owner_name": "Titan Airways Malta",
+          "group": "Titan Airways",
+          "total_flights": 1,
+          "total_bh": 0.7,
+          "acmi_flights": 1,
+          "acmi_bh": 0.7,
+          "clients": [
+            {
+              "icao": "BCS",
+              "name": "EAT Leipzig",
+              "flights": 1,
+              "bh": 0.7
+            }
+          ],
+          "routes": [
+            "EDDP-LKTB"
+          ],
+          "flight_log": [
+            {
+              "callsign": "BCS2KK",
+              "operator_icao": "BCS",
+              "operator_name": "EAT Leipzig",
+              "is_acmi": true,
+              "route": "EDDP-LKTB",
+              "dep_time": "2026-12-30T04:00:47Z",
+              "arr_time": "2026-12-30T04:43:40Z",
+              "bh": 0.7
+            }
+          ]
+        },
+        {
+          "registration": "9H-ZTC",
+          "type": "A321F",
+          "owner_icao": "TMT",
+          "owner_name": "Titan Airways Malta",
+          "group": "Titan Airways",
+          "total_flights": 2,
+          "total_bh": 3.5,
+          "acmi_flights": 2,
+          "acmi_bh": 3.5,
+          "clients": [
+            {
+              "icao": "BCS",
+              "name": "EAT Leipzig",
+              "flights": 2,
+              "bh": 3.5
+            }
+          ],
+          "routes": [
+            "EDDP-LFRS",
+            "LFRS-EDDP"
+          ],
+          "flight_log": [
+            {
+              "callsign": "BCS7DP",
+              "operator_icao": "BCS",
+              "operator_name": "EAT Leipzig",
+              "is_acmi": true,
+              "route": "EDDP-LFRS",
+              "dep_time": "2026-12-30T03:31:49Z",
+              "arr_time": "2026-12-30T05:30:03Z",
+              "bh": 2.0
+            },
+            {
+              "callsign": "BCS43A",
+              "operator_icao": "BCS",
+              "operator_name": "EAT Leipzig",
+              "is_acmi": true,
+              "route": "LFRS-EDDP",
+              "dep_time": "2026-12-30T21:01:08Z",
+              "arr_time": "2026-12-30T22:33:58Z",
+              "bh": 1.5
+            }
+          ]
+        },
+        {
+          "registration": "9H-ZTD",
+          "type": "A321F",
+          "owner_icao": "TMT",
+          "owner_name": "Titan Airways Malta",
+          "group": "Titan Airways",
+          "total_flights": 2,
+          "total_bh": 3.8,
+          "acmi_flights": 2,
+          "acmi_bh": 3.8,
+          "clients": [
+            {
+              "icao": "BCS",
+              "name": "EAT Leipzig",
+              "flights": 2,
+              "bh": 3.8
+            }
+          ],
+          "routes": [
+            "EDDP-EIDW",
+            "EIDW-EDDP"
+          ],
+          "flight_log": [
+            {
+              "callsign": "BCS2882",
+              "operator_icao": "BCS",
+              "operator_name": "EAT Leipzig",
+              "is_acmi": true,
+              "route": "EDDP-EIDW",
+              "dep_time": "2026-12-30T03:26:34Z",
+              "arr_time": "2026-12-30T05:31:52Z",
+              "bh": 2.1
+            },
+            {
+              "callsign": "BCS1RF",
+              "operator_icao": "BCS",
+              "operator_name": "EAT Leipzig",
+              "is_acmi": true,
+              "route": "EIDW-EDDP",
+              "dep_time": "2026-12-30T20:52:38Z",
+              "arr_time": "2026-12-30T22:37:12Z",
+              "bh": 1.7
+            }
+          ]
+        },
+        {
+          "registration": "OM-EDB",
+          "type": "B738F",
+          "owner_icao": "AXQ",
+          "owner_name": "AirExplore",
+          "group": "AirExplore",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "OM-EDC",
+          "type": "B738F",
+          "owner_icao": "AXQ",
+          "owner_name": "AirExplore",
+          "group": "AirExplore",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "OM-EDD",
+          "type": "B738F",
+          "owner_icao": "AXQ",
+          "owner_name": "AirExplore",
+          "group": "AirExplore",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "OM-EDH",
+          "type": "B738F",
+          "owner_icao": "AXQ",
+          "owner_name": "AirExplore",
+          "group": "AirExplore",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "OM-IEX",
+          "type": "B738",
+          "owner_icao": "AXQ",
+          "owner_name": "AirExplore",
+          "group": "AirExplore",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "OM-JEX",
+          "type": "B738",
+          "owner_icao": "AXQ",
+          "owner_name": "AirExplore",
+          "group": "AirExplore",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "OM-KEX",
+          "type": "B738",
+          "owner_icao": "AXQ",
+          "owner_name": "AirExplore",
+          "group": "AirExplore",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "OM-LEX",
+          "type": "B738",
+          "owner_icao": "AXQ",
+          "owner_name": "AirExplore",
+          "group": "AirExplore",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "OM-MEX",
+          "type": "B738",
+          "owner_icao": "AXQ",
+          "owner_name": "AirExplore",
+          "group": "AirExplore",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        },
+        {
+          "registration": "OM-NEX",
+          "type": "B738",
+          "owner_icao": "AXQ",
+          "owner_name": "AirExplore",
+          "group": "AirExplore",
+          "total_flights": 0,
+          "total_bh": 0.0,
+          "acmi_flights": 0,
+          "acmi_bh": 0.0,
+          "clients": [],
+          "routes": [],
+          "flight_log": []
+        }
+      ]
+    },
+    {
       "last_updated": "2026-12-30 11:48 LT",
       "report_date": "2026-12-29",
       "interval_from": "2026-12-29 00:01",
